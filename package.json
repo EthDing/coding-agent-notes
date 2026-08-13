@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "scripts": {
+    "docs:dev": "vitepress",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "mermaid": "^11.16.1",
+    "vitepress": "1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}
