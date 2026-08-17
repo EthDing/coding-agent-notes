@@ -2,6 +2,7 @@ import { withMermaid } from 'vitepress-plugin-mermaid'
 
 const sandboxNote = '/notes/claude-code/Claude Code 的沙箱是如何构建的'
 const autoMemoryNote = '/notes/claude-code/Claude Code 的 auto memory 是怎么设计的（上）'
+const autoMemoryPart2Note = '/notes/claude-code/Claude Code 的 auto memory 是怎么设计的（下）'
 
 export default withMermaid({
   lang: 'zh-CN',
@@ -19,7 +20,8 @@ export default withMermaid({
         text: 'Claude Code',
         items: [
           { text: 'Claude Code 的沙箱是如何构建的', link: sandboxNote },
-          { text: 'Claude Code 的 auto memory 是怎么设计的（上）', link: autoMemoryNote }
+          { text: 'Claude Code 的 auto memory 是怎么设计的（上）', link: autoMemoryNote },
+          { text: 'Claude Code 的 auto memory 是怎么设计的（下）【粗稿 v2】', link: autoMemoryPart2Note }
         ]
       }
     ]
